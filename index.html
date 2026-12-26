@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1b1020">
+<title>Our Story</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+<canvas id="hearts" aria-hidden="true"></canvas>
+
+<!-- PASSWORD GATE -->
+<section class="gate" id="gate" aria-label="Password screen">
+  <div class="bubble-scene" id="bubbleScene" aria-hidden="true"></div>
+  <div class="gate-box">
+    <div class="pulse">♥</div>
+    <h1 id="gateTitle"></h1>
+    <p id="gateSub"></p>
+    <form id="gateForm" autocomplete="off">
+      <input type="password" id="pw" placeholder="Our secret word" aria-label="Password" required autocomplete="off">
+      <button class="btn primary" type="submit">Unlock</button>
+    </form>
+    <p class="err" id="gateErr" role="alert" aria-live="polite"></p>
+    <div class="wrong-love" id="wrongLove" hidden>
+      <img id="passwordGif" src="images/password-love.gif" alt="A little surprise for you, Aya">
+      <p id="wrongLoveText"></p>
+    </div>
+    <button class="btn hint-btn" id="hintBtn" type="button" hidden>Need a hint, my love? ♥</button>
+    <div class="wait" id="wait" hidden>
+      <h2 id="waitTitle"></h2><p id="waitText"></p><div class="counter" id="waitCounter"></div>
+      <button class="btn primary" id="waitOpen" hidden>Open your gift</button>
+    </div>
+  </div>
+  <div class="hint-overlay" id="hintOverlay" hidden>
+    <div class="hint-card" role="dialog" aria-modal="true" aria-labelledby="hintTitle">
+      <button class="hint-close" id="hintClose" type="button" aria-label="Close hint">×</button>
+      <div class="hint-heart">♥</div><h2 id="hintTitle"></h2>
+      <img id="hintImage" src="images/secret-hint.jpg" alt="A special clue" class="blur-reveal" hidden>
+      <p id="hintText"></p>
+      <button class="btn primary" id="hintDone" type="button">I'll try again ♥</button>
+    </div>
+  </div>
+</section>
+
+<!-- COVER -->
+<section class="cover" id="cover">
+  <div><div class="pulse">♥</div><h1 id="coverTitle"></h1><p id="coverSub"></p><button class="btn primary" id="startBtn">Open our story</button></div>
+</section>
+<button class="icon-btn fab" id="muteBtn" aria-label="Pause music" title="Pause / play music" hidden>♪</button>
+<nav class="nav" id="nav" hidden>
+  <button class="brand" data-go="home" aria-label="Home">Aya ♥</button>
+  <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  <ul id="navList">
+    <li><button data-go="home" class="on">Home</button></li><li><button data-go="about">About Aya</button></li><li><button data-go="story">Our Story</button></li><li><button data-go="gallery">Gallery</button></li><li><button data-go="surprise">Surprise</button></li>
+  </ul>
+</nav>
+<div class="curtain" id="curtain" aria-hidden="true"><video id="curtainVideo" muted playsinline preload="none" hidden></video><span id="curtainHeart">♥</span></div>
+<main>
+  <section class="view active" id="view-home"><div class="hero"><div><div class="names" id="names"></div><h2 id="heroTitle"></h2><p id="heroText"></p><div class="today-card" id="todayCard" hidden><a href="#" id="todayLink"><span class="today-heart">♥</span><span><span id="todayLeadText"></span> <strong id="todayChapterTitle"></strong></span></a></div><div class="counter" id="counter"></div><div class="btns"><button class="btn primary" data-go="story">Start our story</button><button class="btn" data-go="surprise">Go to your surprise</button></div></div></div></section>
+  <section class="view" id="view-about"><div class="page-head"><h2 id="aboutTitle"></h2><p id="aboutSub"></p></div><div class="about"><div class="portrait" id="portrait">♥</div><div><p class="intro" id="aboutIntro"></p><dl class="facts" id="facts"></dl></div></div><div class="page-head" style="padding-top:1rem"><h2 style="font-size:2rem" id="reasonsTitle"></h2></div><div class="reasons" id="reasons"></div></section>
+  <section class="view" id="view-story"><div class="page-head"><h2 id="storyTitle"></h2><p id="storySub"></p></div><nav class="month-tabs" id="monthTabs" aria-label="Jump to a month"></nav><div class="timeline" id="timeline"></div></section>
+  <section class="view" id="view-gallery"><div class="page-head"><h2 id="galleryTitle"></h2><p id="gallerySub"></p></div><div class="chips" id="chips"></div><div class="mosaic" id="mosaic"></div></section>
+  <section class="view" id="view-surprise"><section class="finale"><h2 id="finaleTitle"></h2><figure class="video" id="videoBox" hidden><video id="finalVideo" controls playsinline preload="metadata"></video><figcaption id="videoCap"></figcaption></figure><button class="btn primary" id="letterBtn">Open your birthday card</button><div class="letter" id="letter"></div></section></section>
+</main>
+<footer id="footer"></footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Photo viewer" aria-modal="true"><button class="icon-btn lb-close" id="lbClose" aria-label="Close">✕</button><button class="icon-btn lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">‹</button><button class="icon-btn lb-nav lb-next" id="lbNext" aria-label="Next photo">›</button><div><img id="lbImg" alt=""><video id="lbVideo" controls playsinline hidden></video><p id="lbCap"></p></div></div>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
