@@ -70,18 +70,15 @@ const CHAPTERS = [
     text: "هنا ابتدت لعنة فوادفون  و اول رجوع كلام مابينا تاني بعد فترة كبيرة والاستوري واه من الاستوري",
     photos: [
       { src: "images/Dec-25/paintingDEc-25.jpg", caption: "دي كانت اول لوحة هي اللي جابتني" },
-      { src: "images/Dec-25/dec1.jpg", caption: "دي اول صورة انا وانتي" },
-      { src: "images/Dec-25/chrismas.jpg", caption: "لا بموت في الصورة مش أكتر" }
-    ],
+      { src: "images/Dec-25/dec1.jpg", caption: "دي اول صورة انا وانتي" }
+        ],
     music: { src: "music/enkontghaly.mp3", title: "Our first song" }
   },
   {
     date: "January 2026",
     title: "الشهر اللي اتقال فيه اول كلمة بحبك ♥ ♥",
-    text: " شهر كله كان تلميحات من يوم السينما لحد ما طلعت كلمة بحبك  هي متجيش حاجه جنب احساسي حاليا",
+    text: " شهر كله كان تلميحات  لحد ما طلعت كلمة بحبك  هي متجيش حاجه جنب احساسي حاليا",
     photos: [
-      { src: "images/Jan-26/cinema1st.jpg", caption: "مش محتاجة الحاجه الوحيدة العدلة في اليوم هو انتي وطبعا فنفس اليوم اخدنا بالنا من القرب" },
-      { src: "images/Jan-26/eyes.jpg", caption: "يبوي ع الحلاوة" },
       { src: "images/Jan-26/flowerweb.jpg", caption: "أول صورة بوكيه ابعته شات وكان عاجبني شكله" }
     ],
     music: { src: "music/60.Kont_Feen.mp3", title: "أول تلميح منك كان بأغنية دي" }
@@ -89,12 +86,9 @@ const CHAPTERS = [
   {
     date: "February 2026", title: "الشهر اللي مشاعرنا زادت فيه", text: "يوم الفلانتين من احلي ايامي معاكي وطبعا يوم الفان داي ده كان اليوم اللي كان نفسي ابقي حنبك فيه",
     photos: [
-      {src:"images/Feb-26/V1.jpg",caption:"اول سينما حبيتها معاكي "},
       {src:"images/Feb-26/funday.jpg",caption:"اليوم اللي كنت كاره في حياتي عشان كنتي نفسي ابقي معاكي"},
       {src:"images/Feb-26/اا.jpg",caption:"بحب اليوم ده مش اكتر "},
-      {src:"images/Feb-26/wedding.jpg",caption:"ولا ولا اي الحلاوة مع ان الفرح كان تقيل علي قلبي"},
-      {src:"images/Feb-26/sanda.jpg",caption:"أول سندة منك وبحس بكل سندة منك"}
-    ],
+      {src:"images/Feb-26/wedding.jpg",caption:"ولا ولا اي الحلاوة مع ان الفرح كان تقيل علي قلبي"}    ],
     music: {src:"music/medhat.mp3",title:"يا أجمل حب في حياتيييي"}
   },
   {
@@ -138,7 +132,6 @@ const CHAPTERS = [
     {
     date: "Jul 2026", title: "بحبك", text: "الشهر اللي بعد الخطوبة ده احلي احساس كأني ملكت كل حاجه مع حبيبي اللي عايز اكمل معاه",
     photos: [
-      {src:"images/Jul-26/book.jpg",caption:"من احلي الصور اللي بحبها"},
       {src:"images/Jul-26/she.jpg",caption:"ده الوش االوحيد اللي ليه الحق انه يخش في حياتي"},
       {src:"images/Jul-26/shehab.jpg",caption:"اول احساس احسه ان بقي في شخص يهمني وحابب اخده معايا"},
       {src:"images/Jul-26/qla3a.jpg",caption:"من الايام اللي حسيت فيها بإنبساطك باليوم"}
@@ -149,12 +142,7 @@ const CHAPTERS = [
       {
     date: "Aug 2026", title: "شهر الخروجات اعتقد", text: "بقولك اي انا بجد بحبك ونفسي العمر كله سوا ومشوفش فيكي اي حاجه وحشه طول عمري اتمني اني يوم ما تجوز اتجوز حد بحبها وتحبني بس متخيلتش اني لو هحب هحبك كده انتي بنوتي الحلوة و صاحبتي وحبيبتي  وزوجتي اللي اتمني اعيش معاها العمر كله",
     photos: [
-      {src:"images/Aug/ayaaa.jpg",caption:"تحففففففففففففففففففه"},
-      {src:"images/Aug/sea.jpg",caption:"معتقدتش اني في حاجه ممكن تبسطي غير وجودك جنبي بأبسط الاشياء"},
-      {src:"images/Aug/falki.jpg",caption:"مع كل سنده بحس بيها وبتبسط بده جدا بحس قد اي اللي معايا مش خايف مني افهمه غلط وده فعلا بحب وجودك جمبي وسندتك عليا"},
-      {src:"images/Aug/sea2.jpg",caption:"الصورة غريبة بس بحبها اوي"},
-   {src:"images/Aug/sanda.jpg",caption:"انا بحبك اوي يا حبيبي "},
-    ],
+      {src:"images/Aug/ayaaa.jpg",caption:"تحففففففففففففففففففه"}    ],
     music: {src:"music/mofadel.mp3",title:"هتفضلي المفضل لقلبي"}
   },
       {
@@ -164,9 +152,7 @@ const CHAPTERS = [
       {src:"images/Sep/flowers.jpg",caption:"ده بجد"},
       {src:"images/Sep/grad.jpg",caption:"من الايام اللي حسستني انك مش حبيبي بس انتي كل حاجه بالنسبالي قد حسيت اني مبسوط كأن تخرجي بحبك"},
       {src:"images/Sep/cairo.jpg",caption:"احساسي اليوم ده بيكي كان عالي اوي"},
-      {src:"images/Sep/eyes.jpg",caption:"العيون الوحيده اللي سامح انها تبص في حياتي"},
-  {src:"images/Sep/birth.jpg",caption:"شكرا علي حاجه في اليوم ده ومتضايقيش لحظه اني اعمل في احساس وحش ليكي اكيد مكنتش اقصد اذيكي بس انا فعلا بحبك اوي"}
-
+      {src:"images/Sep/eyes.jpg",caption:"العيون الوحيده اللي سامح انها تبص في حياتي"}
     ],
     music: {src:"music/makany.mp3",title:"المكان اللي اتمني ارجعله طول عمري "}
   },
@@ -184,7 +170,6 @@ const CHAPTERS = [
       {
     date: "Nov 2026", title: "نور عيني", text: "الفتره دي انتي تعبتي فيها قد اي كنت خايف عليكي وحاسس اني حته جوايا تعبان فيها بس يا حبييي اتمني تاخدي بالك علي نفسك ياريت عشان انا بخاف عليكي اوي ",
     photos: [
-      {src:"images/Nov-26/green.jpg",caption:"من احلي الصور اللي بحبها"},
       {src:"images/Nov-26/ayaaa.jpg",caption:"تحققفففففففففففففففه"},
       {src:"images/Nov-26/green2.jpg",caption:"لا بحبك  "}
 
@@ -196,9 +181,7 @@ const CHAPTERS = [
     photos: [
       {src:"images/Dec-26/key.jpg",caption:"احلي احساس حسيته كأني عملت حاجه صح في حياتي"},
       {src:"images/Dec-26/cinema.jpg",caption:"بحب اشوفك يا حبيبي"},
-      {src:"images/Dec-26/doctor.jpg",caption:"بحبك اوي يا حبيبي"},
-      {src:"images/Dec-26/hob.jpg",caption:"من احلي الاوقات اللي قضيتها معاكي يا حبيبي"}
-
+      {src:"images/Dec-26/doctor.jpg",caption:"بحبك اوي يا حبيبي"}
 
     ],
     music: {src:"music/gnat.mp3",title:"بحبك يا حياتي"}
