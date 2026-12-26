@@ -12,6 +12,6 @@ if errorlevel 1 (echo Commit failed. & pause & exit /b 1)
 git push -u origin main
 if errorlevel 1 (echo Upload failed. & pause & exit /b 1)
 
-echo Done. Now turn on GitHub Pages.
-start https://github.com/mahmoud35634/yoyo-Birthday/settings/pages
+echo Done. Your page will be live in a few minutes.
+start https://youyty-birthday.github.io
 pause
